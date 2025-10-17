@@ -1,0 +1,21 @@
+<div class="counter-app">
+  <h1>{{ title }}</h1>
+
+  <div class="counter-display" [class.bumped]="bumped">
+    {{ counter }}
+  </div>
+
+  <div class="buttons">
+    <button (click)="increment()">+1</button>
+    <button (click)="decrement()">-1</button>
+    <button (click)="reset()">Reset</button>
+  </div>
+
+  <div class="history">
+    <h3>History</h3>
+    <button *ngIf="history.length" (click)="clearHistory()">Clear History</button>
+    <ul>
+      <li *ngFor="let entry of history">{{ entry }}</li>
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,1 @@
+{"ast":null,"code":"// Polyfills file for Angular 14 (kept minimal)\nimport 'zone.js/dist/zone'; // Included with Angular CLI.","map":null,"metadata":{},"sourceType":"module"}
